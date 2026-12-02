@@ -54,6 +54,10 @@ connected:    Since 1993 — still haven't taken the other pill ...
     <img src="https://raw.githubusercontent.com/jeanlezy/jeanlezy/main/duck_gnl" width="250" />
   </a>
 
+   <a href="https://github.com/jeanlezy/42-push_swap">
+    <img src="https://raw.githubusercontent.com/jeanlezy/jeanlezy/main/duck_pushswap.png" width="250" />
+  </a>
+
 </div>
 
 <br>
